@@ -1102,29 +1102,7 @@ button {
     display: block;
 }
 
-.creative-play {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
 
-    width: 80px;
-    height: 80px;
-    display: grid;
-    place-items: center;
-
-    background: #FFFFFF;
-    border: 2px solid var(--accent);
-    border-radius: 50%;
-    color: var(--accent);
-    font-size: 1.15rem;
-    padding-left: 4px;
-    box-shadow: var(--shadow-md);
-
-    z-index: 2;
-    animation: none !important;
-    transition: none !important;
-}
 
 .creative-content {
     padding: 50px;
@@ -1153,20 +1131,8 @@ button {
     margin-top: 30px;
 }
 
-.creative-play {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
 
-.play-icon {
-    width: 0;
-    height: 0;
-    border-top: 7px solid transparent;
-    border-bottom: 7px solid transparent;
-    border-left: 11px solid currentColor;
-    margin-left: 3px;
-}
+
 
 /* ==================================================
    EXPERIENCE
