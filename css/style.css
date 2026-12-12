@@ -1073,6 +1073,7 @@ button {
 
 .creative-work {
     background: var(--background-soft);
+    margin-bottom: 0;
 }
 
 .creative-card {
@@ -1138,8 +1139,13 @@ button {
    EXPERIENCE
 ================================================== */
 
+
+
 .experience {
     background: var(--background);
+    margin-top: 32px;
+    border-radius: 16px;
+    overflow: hidden;
 }
 
 .experience-list {
@@ -1813,3 +1819,4 @@ button {
     transform: translateY(-6px);
     box-shadow: var(--shadow-md);
 }
+
