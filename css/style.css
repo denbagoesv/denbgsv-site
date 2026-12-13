@@ -1569,6 +1569,12 @@ button {
         padding: 23px;
     }
 
+    /* Chip mengisi lebar baris agar tidak ada ruang kosong */
+    .skill-items span {
+        flex: 1 0 auto;
+        justify-content: center;
+    }
+
     /* Projects */
     .project-grid {
         grid-template-columns: 1fr;
