@@ -700,6 +700,12 @@ button {
     font-size: 1.15rem;
 }
 
+.skill-items span img {
+    width: 1.15rem;
+    height: 1.15rem;
+    object-fit: contain;
+}
+
 .skill-items span:hover {
     background: var(--accent);
     color: #FFFFFF;
@@ -1716,15 +1722,15 @@ button {
     flex-shrink: 0;
 }
 
-/* INFINITE SLIDE ANIMATION */
+/* INFINITE SLIDE RIGHT ANIMATION */
 
 @keyframes techSlide {
     from {
-        transform: translateX(0);
+        transform: translateX(-50%);
     }
 
     to {
-        transform: translateX(-50%);
+        transform: translateX(0);
     }
 }
 
